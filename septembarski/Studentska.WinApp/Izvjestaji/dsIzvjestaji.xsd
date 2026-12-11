@@ -11,7 +11,21 @@
   </xs:annotation>
   <xs:element name="dsIzvjestaji" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="dsIzvjestaji" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsIzvjestaji">
     <xs:complexType>
-      <xs:choice minOccurs="0" maxOccurs="unbounded" />
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Clanarina" msprop:Generator_RowEvHandlerName="ClanarinaRowChangeEventHandler" msprop:Generator_RowDeletedName="ClanarinaRowDeleted" msprop:Generator_RowDeletingName="ClanarinaRowDeleting" msprop:Generator_RowEvArgName="ClanarinaRowChangeEvent" msprop:Generator_TablePropName="Clanarina" msprop:Generator_RowChangedName="ClanarinaRowChanged" msprop:Generator_RowChangingName="ClanarinaRowChanging" msprop:Generator_TableClassName="ClanarinaDataTable" msprop:Generator_RowClassName="ClanarinaRow" msprop:Generator_TableVarName="tableClanarina" msprop:Generator_UserTableName="Clanarina">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Rb" msprop:Generator_ColumnPropNameInRow="Rb" msprop:Generator_ColumnPropNameInTable="RbColumn" msprop:Generator_ColumnVarNameInTable="columnRb" msprop:Generator_UserColumnName="Rb" type="xs:string" minOccurs="0" />
+              <xs:element name="Student" msprop:Generator_ColumnPropNameInRow="Student" msprop:Generator_ColumnPropNameInTable="StudentColumn" msprop:Generator_ColumnVarNameInTable="columnStudent" msprop:Generator_UserColumnName="Student" type="xs:string" minOccurs="0" />
+              <xs:element name="Sekcija" msprop:Generator_ColumnPropNameInRow="Sekcija" msprop:Generator_ColumnPropNameInTable="SekcijaColumn" msprop:Generator_ColumnVarNameInTable="columnSekcija" msprop:Generator_UserColumnName="Sekcija" type="xs:string" minOccurs="0" />
+              <xs:element name="Period" msprop:Generator_ColumnPropNameInRow="Period" msprop:Generator_ColumnPropNameInTable="PeriodColumn" msprop:Generator_ColumnVarNameInTable="columnPeriod" msprop:Generator_UserColumnName="Period" type="xs:string" minOccurs="0" />
+              <xs:element name="Iznos" msprop:Generator_ColumnPropNameInRow="Iznos" msprop:Generator_ColumnPropNameInTable="IznosColumn" msprop:Generator_ColumnVarNameInTable="columnIznos" msprop:Generator_UserColumnName="Iznos" type="xs:string" minOccurs="0" />
+              <xs:element name="NacinPlacanja" msprop:Generator_ColumnPropNameInRow="NacinPlacanja" msprop:Generator_ColumnPropNameInTable="NacinPlacanjaColumn" msprop:Generator_ColumnVarNameInTable="columnNacinPlacanja" msprop:Generator_UserColumnName="NacinPlacanja" type="xs:string" minOccurs="0" />
+              <xs:element name="Pretplata" msprop:Generator_ColumnPropNameInRow="Pretplata" msprop:Generator_ColumnPropNameInTable="PretplataColumn" msprop:Generator_ColumnVarNameInTable="columnPretplata" msprop:Generator_UserColumnName="Pretplata" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
     </xs:complexType>
   </xs:element>
 </xs:schema>

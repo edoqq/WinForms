@@ -47,6 +47,7 @@
             pictureBox1.Size = new Size(320, 417);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
+            pictureBox1.DoubleClick += pictureBox1_DoubleClick;
             // 
             // txtNaziv
             // 
@@ -74,6 +75,7 @@
             btnSacuvaj.TabIndex = 3;
             btnSacuvaj.Text = "Sacuvaj";
             btnSacuvaj.UseVisualStyleBackColor = true;
+            btnSacuvaj.Click += btnSacuvaj_Click;
             // 
             // cbAktivna
             // 

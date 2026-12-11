@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 
 using Studentska.Data.Entiteti;
-
+using Studentska.Data.Modeli;
 using System.Configuration;
 
 namespace Studentska.Servis
@@ -25,6 +25,7 @@ namespace Studentska.Servis
         public DbSet<Student> Studenti { get; set; }
         public DbSet<Predmet> Predmeti { get; set; }
         public DbSet<AkademskaGodina> AkademskeGodine { get; set; }
-
+        public DbSet<SekcijeIB240101> SekcijeIB240101 { get; set; }
+        public DbSet<ClanarineIB240101> ClanarineIB240101 { get; set; }
     }
 }

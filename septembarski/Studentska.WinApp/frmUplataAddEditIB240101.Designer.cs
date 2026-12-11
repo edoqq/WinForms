@@ -90,6 +90,7 @@
             btnGenerisi.TabIndex = 4;
             btnGenerisi.Text = "Generisi uplate";
             btnGenerisi.UseVisualStyleBackColor = true;
+            btnGenerisi.Click += btnGenerisi_Click;
             // 
             // groupBox1
             // 
@@ -110,6 +111,7 @@
             btnSacuvaj.TabIndex = 4;
             btnSacuvaj.Text = "Sacuvaj";
             btnSacuvaj.UseVisualStyleBackColor = true;
+            btnSacuvaj.Click += btnSacuvaj_Click;
             // 
             // txtIznos
             // 
@@ -232,6 +234,7 @@
             Controls.Add(label1);
             Name = "frmUplataAddEditIB240101";
             Text = "frmUplataAddEditIB240101";
+            Load += frmUplataAddEditIB240101_Load;
             ((System.ComponentModel.ISupportInitialize)nupGodina).EndInit();
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();

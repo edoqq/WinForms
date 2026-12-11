@@ -33,6 +33,13 @@
             label1 = new Label();
             btnNovaSekcija = new Button();
             dataGridView1 = new DataGridView();
+            Student = new DataGridViewTextBoxColumn();
+            Sekcija = new DataGridViewTextBoxColumn();
+            Period = new DataGridViewTextBoxColumn();
+            IznosUplate = new DataGridViewTextBoxColumn();
+            NacinPlacanja = new DataGridViewTextBoxColumn();
+            DatumUplate = new DataGridViewTextBoxColumn();
+            btnObrisi = new DataGridViewButtonColumn();
             btnNovaUplata = new Button();
             label2 = new Label();
             btnPrint = new Button();
@@ -45,6 +52,7 @@
             txtStudentSekcija.Name = "txtStudentSekcija";
             txtStudentSekcija.Size = new Size(356, 23);
             txtStudentSekcija.TabIndex = 0;
+            txtStudentSekcija.TextChanged += txtStudentSekcija_TextChanged;
             // 
             // cmbNacin
             // 
@@ -55,6 +63,7 @@
             cmbNacin.Name = "cmbNacin";
             cmbNacin.Size = new Size(194, 23);
             cmbNacin.TabIndex = 1;
+            cmbNacin.SelectedIndexChanged += cmbNacin_SelectedIndexChanged;
             // 
             // label1
             // 
@@ -67,29 +76,86 @@
             // 
             // btnNovaSekcija
             // 
-            btnNovaSekcija.Location = new Point(584, 31);
+            btnNovaSekcija.Location = new Point(584, 25);
             btnNovaSekcija.Name = "btnNovaSekcija";
             btnNovaSekcija.Size = new Size(99, 31);
             btnNovaSekcija.TabIndex = 3;
             btnNovaSekcija.Text = "Nova Sekcija";
             btnNovaSekcija.UseVisualStyleBackColor = true;
+            btnNovaSekcija.Click += btnNovaSekcija_Click;
             // 
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Student, Sekcija, Period, IznosUplate, NacinPlacanja, DatumUplate, btnObrisi });
             dataGridView1.Location = new Point(12, 83);
             dataGridView1.Name = "dataGridView1";
+            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridView1.Size = new Size(776, 326);
             dataGridView1.TabIndex = 4;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
+            dataGridView1.CellContentDoubleClick += dataGridView1_CellContentDoubleClick;
+            // 
+            // Student
+            // 
+            Student.DataPropertyName = "Student";
+            Student.HeaderText = "Student";
+            Student.Name = "Student";
+            Student.ReadOnly = true;
+            // 
+            // Sekcija
+            // 
+            Sekcija.DataPropertyName = "Sekcija";
+            Sekcija.HeaderText = "Sekcija";
+            Sekcija.Name = "Sekcija";
+            Sekcija.ReadOnly = true;
+            // 
+            // Period
+            // 
+            Period.DataPropertyName = "Period";
+            Period.HeaderText = "Period";
+            Period.Name = "Period";
+            Period.ReadOnly = true;
+            // 
+            // IznosUplate
+            // 
+            IznosUplate.DataPropertyName = "IznosUplate";
+            IznosUplate.HeaderText = "Iznos(BAM)";
+            IznosUplate.Name = "IznosUplate";
+            IznosUplate.ReadOnly = true;
+            // 
+            // NacinPlacanja
+            // 
+            NacinPlacanja.DataPropertyName = "NacinPlacanja";
+            NacinPlacanja.HeaderText = "Nacin placanja";
+            NacinPlacanja.Name = "NacinPlacanja";
+            NacinPlacanja.ReadOnly = true;
+            // 
+            // DatumUplate
+            // 
+            DatumUplate.DataPropertyName = "DatumUplate";
+            DatumUplate.HeaderText = "DatumUplate";
+            DatumUplate.Name = "DatumUplate";
+            DatumUplate.ReadOnly = true;
+            // 
+            // btnObrisi
+            // 
+            btnObrisi.DataPropertyName = "btnObrisi";
+            btnObrisi.HeaderText = "";
+            btnObrisi.Name = "btnObrisi";
+            btnObrisi.ReadOnly = true;
+            btnObrisi.Text = "Obrisi";
+            btnObrisi.UseColumnTextForButtonValue = true;
             // 
             // btnNovaUplata
             // 
-            btnNovaUplata.Location = new Point(689, 29);
+            btnNovaUplata.Location = new Point(689, 24);
             btnNovaUplata.Name = "btnNovaUplata";
             btnNovaUplata.Size = new Size(99, 33);
             btnNovaUplata.TabIndex = 3;
             btnNovaUplata.Text = "Nova Uplata";
             btnNovaUplata.UseVisualStyleBackColor = true;
+            btnNovaUplata.Click += btnNovaUplata_Click;
             // 
             // label2
             // 
@@ -108,6 +174,7 @@
             btnPrint.TabIndex = 3;
             btnPrint.Text = "Print";
             btnPrint.UseVisualStyleBackColor = true;
+            btnPrint.Click += btnPrint_Click;
             // 
             // frmPretragaIB240101
             // 
@@ -124,6 +191,7 @@
             Controls.Add(txtStudentSekcija);
             Name = "frmPretragaIB240101";
             Text = "frmPretragaIB240101";
+            Load += frmPretragaIB240101_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -139,5 +207,12 @@
         private Button btnNovaUplata;
         private Label label2;
         private Button btnPrint;
+        private DataGridViewTextBoxColumn Student;
+        private DataGridViewTextBoxColumn Sekcija;
+        private DataGridViewTextBoxColumn Period;
+        private DataGridViewTextBoxColumn IznosUplate;
+        private DataGridViewTextBoxColumn NacinPlacanja;
+        private DataGridViewTextBoxColumn DatumUplate;
+        private DataGridViewButtonColumn btnObrisi;
     }
 }
